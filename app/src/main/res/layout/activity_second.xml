@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#FFF0F5"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:id="@+id/txtOwnerInfo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Инфо о владельце"
+        android:textSize="18sp"
+        android:layout_marginTop="20dp"
+        android:textColor="#880E4F"/>
+
+    <EditText
+        android:id="@+id/editCatName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Введите кличку котика"
+        android:layout_marginTop="30dp"/>
+
+    <TextView
+        android:id="@+id/txtTimeResult"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Время записи ещё не выбрано"
+        android:textSize="16sp"
+        android:layout_marginTop="40dp"
+        android:textStyle="italic"/>
+
+    <Button
+        android:id="@+id/btnPickTime"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Выбрать время приёма"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="#F48FB1"/>
+
+</LinearLayout>
